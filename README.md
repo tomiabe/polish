@@ -244,3 +244,12 @@ scripts/             manual test scripts
 ## Notes on token cost
 
 Polish sends full, line-numbered file contents and any supplied screenshots to the selected provider. `--dry-run` estimates the complete text prompt and screenshot budget, then shows the request batches without making an API call. Text estimates use roughly four characters per token; screenshot estimates are configurable. Limits are estimates, not provider guarantees. Configure per-provider request and per-minute budgets from your provider's current model and account limits. A file that cannot fit the configured input budget is reported before a request; files are not split internally. `--context` narrows findings but does not reduce source sent. Keep `maxFiles` and `maxFileBytes` tight, and review the screens you touch rather than whole repositories.
+
+## License
+
+Polish is licensed under the [MIT License](LICENSE).
+
+Some files in the repository are third-party and keep their own terms:
+
+- `docs/assets/lenis/` bundles [Lenis](https://github.com/darkroomengineering/lenis) (MIT, © 2024 darkroom.engineering). Its notice is retained in `docs/assets/lenis/LICENSE`.
+- `docs/assets/provider-icons/` holds the Anthropic, Google Gemini, Groq, OpenAI, and OpenRouter logos. Those marks belong to their respective owners and are used only to identify each provider; the MIT license above does not grant any rights to them.
